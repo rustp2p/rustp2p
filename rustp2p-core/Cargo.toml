@@ -25,7 +25,7 @@ dyn-clone = "1.0"
 
 
 [target.'cfg(target_os = "windows")'.dependencies]
-windows-sys = { version = "0.61", features = ["Win32_Foundation",
+windows-sys = { version = "0.101", features = ["Win32_Foundation",
     "Win32_NetworkManagement",
     "Win32_NetworkManagement_IpHelper",
     "Win32_Networking_WinSock",
