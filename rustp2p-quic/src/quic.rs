@@ -374,7 +374,7 @@ impl QuicEndpoint {
             transport
         });
 
-        let key_provider = rustls::crypto::ring::default_provider();
+        let key_provider = rustls::crypto::aws_lc_rs::default_provider();
         let mut server_crypto =
             rustls::ServerConfig::builder_with_provider(Arc::new(key_provider.clone()))
                 .with_safe_default_protocol_versions()

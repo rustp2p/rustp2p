@@ -65,7 +65,7 @@ impl RustlsClientCertificateVerifier {
     pub(crate) fn new(verifier: Arc<dyn CertificateVerifier>) -> Arc<Self> {
         Arc::new(Self {
             verifier,
-            provider: Arc::new(rustls::crypto::ring::default_provider()),
+            provider: Arc::new(rustls::crypto::aws_lc_rs::default_provider()),
         })
     }
 }
@@ -139,7 +139,7 @@ impl RustlsCertificateVerifier {
     pub(crate) fn new(verifier: Arc<dyn CertificateVerifier>) -> Arc<Self> {
         Arc::new(Self {
             verifier,
-            provider: Arc::new(rustls::crypto::ring::default_provider()),
+            provider: Arc::new(rustls::crypto::aws_lc_rs::default_provider()),
         })
     }
 }
